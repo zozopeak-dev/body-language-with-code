@@ -1,0 +1,10 @@
+# Local Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

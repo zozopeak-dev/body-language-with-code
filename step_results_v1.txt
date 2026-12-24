@@ -1,0 +1,28 @@
+7/7 contract checks passed
+test: 30 synthetic trajectory groups; no video or humans
+rows = reference; columns = prediction: step no_step unknown
+endpoint
+  step 8 0 2
+  no_step 3 9 0
+  unknown 0 0 8
+ step recall:       8/10 = 80.0% (95% Wilson 49.0% to 94.3%)
+ false alarms:      3/12 = 25.0% (95% Wilson 8.9% to 53.2%)
+ known coverage:    20/22 = 90.9% (95% Wilson 72.2% to 97.5%)
+ correct abstention: 8/8 = 100.0% (95% Wilson 67.6% to 100.0%)
+ disagreement: test-07 step->unknown (near_boundary_or_no_stable_end); test-09 step->unknown (near_boundary_or_no_stable_end); test-17 no_step->step (rear_foot_and_pelvis_endpoints); test-18 no_step->step (rear_foot_and_pelvis_endpoints); test-19 no_step->step (rear_foot_and_pelvis_endpoints)
+ reasons: bad_time_or_gap=1, missing_or_invalid_sample=3, near_boundary_or_no_stable_end=4, no_rear_relocation=9, rear_foot_and_pelvis_endpoints=11, unusable_axis=2
+sequence
+  step 8 0 2
+  no_step 0 12 0
+  unknown 0 0 8
+ step recall:       8/10 = 80.0% (95% Wilson 49.0% to 94.3%)
+ false alarms:      0/12 = 0.0% (95% Wilson 0.0% to 24.2%)
+ known coverage:    20/22 = 90.9% (95% Wilson 72.2% to 97.5%)
+ correct abstention: 8/8 = 100.0% (95% Wilson 67.6% to 100.0%)
+ disagreement: test-07 step->unknown (near_boundary_or_no_stable_end); test-09 step->unknown (near_boundary_or_no_stable_end)
+ reasons: bad_time_or_gap=1, lift_then_stable_rear_contact=8, missing_or_invalid_sample=3, near_boundary_or_no_stable_end=4, no_qualifying_sequence=3, no_rear_relocation=9, unusable_axis=2
+
+d6820659b8acdf18b724d5141dc930c3e9acf954b0ac948379d5a79d2526e351  STEP_PROTOCOL_AR.md
+fce5aeeb3a8f64676065de151af6476c50272cf16b0f2708a15cbcfac41d1cdf  step_cases_v1.py
+1fd7953b1f25fedd8c055952ed828aa71a5e0c9634b1daafc36286796fa36694  step_rules_v1.py
+3440a46d518d2667f40d2642537349fac45f5e18fcadede67a9e6d0dd5073ddf  step_benchmark_v1.py
